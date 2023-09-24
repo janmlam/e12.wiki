@@ -93,16 +93,24 @@ I was starving waiting for Doagashima Shokudo to open. They had a lot of Yuru Ca
 [Koganezaki Park](https://imgur.com/a/ssgtTgD)
 
 This park was rather big, had a tourist information spot with souvenirs and road to different sites such as diving and flower viewing. I went to the Uma Rock took some picture and moved on. (The Tokoroten was 450yen a bottle here)
+
 Lovers Cape
+
 This was not part of the Geo spots our campers went to, but I figured why not since it was along the road.
 Tons of couples as expected, I helped some people take some pictures and figured I did my good deed for today, took some pictures and moved on.
-Cape Mihama - https://imgur.com/a/7phry12
+
+[Cape Mihama](https://imgur.com/a/7phry12)
+
 I made the mistake of parking a little bit far, so I had to walk a lot to circle the cape, the view was stunning and I saw some people diving and camping. 
 
 ### Day6:
 
 Plan: Cape Deai, Cape Ose hand back car. 
+
 Cape Deai
+
 I had the alarm at 0500 to try catching the sunrise at Cape Deai, but little did I realise that the sun came up from wrong side so I made a huge mistake... I did manage to catch Mt. Fuji in the ring though!
+
 Cape Ose
+
 There was a big parking spot here, and fee was based on hours, I spent around 50mins I believe. I had a walk to the shrine and pond and took some pictures. The scenery was really stunning here, but the water looked a little bit muddy, and the fishes were "onto" the visitors expecting food or something. 
