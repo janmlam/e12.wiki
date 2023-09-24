@@ -1,6 +1,7 @@
 ### Intro
 Having planned a trip with friends to Japan, then getting ditched one by one and having no idea if I should do a solo trip or not I remembered reading a Yuru Camp Pilgrimage post on Reddit. After re-reading I decided to plan a trip to the holy grail of real life Yuru Camp locations as well.
 
+### Disclaimer
 I did not research any of these locations, I had only a few days to put this together and I give my huge HUGE thanks to u/peaceshot for literally putting out the plan on the silver platter. As well as the owner of https://animesitemap.pages.dev/map/series/yuru-camp/ without these two, I wouldn't have experienced this. I only put together imgur albums without the comparing shots, apologize if this seemed low effort, I'm writing this almost falling asleep as I have to go to work tomorrow and I really wanted to share my experience. I'm also not into taking pictures, all of these were taken on a phone with no editing.
 
 ### Day0:
@@ -116,3 +117,6 @@ I had the alarm at 0500 to try catching the sunrise at Cape Deai, but little did
 Cape Ose
 
 There was a big parking spot here, and fee was based on hours, I spent around 50mins I believe. I had a walk to the shrine and pond and took some pictures. The scenery was really stunning here, but the water looked a little bit muddy, and the fishes were "onto" the visitors expecting food or something. 
+
+### Ending thoughts
+I could've done more prework like rewatching the anime to save some screenshots for the comparison, some I remembered but there are tons I don't remember. I said in the beginning it was a pilgrimage but I think it mostly ended up with me exploring places the campers went to and I took pictures of my own. I was really bumped at day2 going south, but that's life. Perhaps next time I will do Hamamatsu and Yamanashi again. Renting a car wasn't a problem, I had my own insurance but I have no idea how it will play out if an accident were to happen. Will rent again though, the people I talked with were really kind and helpful. Hope someone finds a little bit of joy reading this, and happy campers!
