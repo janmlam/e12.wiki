@@ -76,7 +76,7 @@ At dinner I met a really nice thai/japanese couple who helped me with some misun
 
 Plan: Tombolo bridge, Dogashima cave tour, Kamego Rock, Uma Rock, Sawada Park, Dogashima Shokudo.
 
-Tombolo bridge take two
+[Tombolo bridge take two](https://imgur.com/a/ERmXHzr)
 
 A lot were on the plan so I checked out early to see the Tombolo Bridge again. In the morning the water was about 40-50cm ish, and checking the water sheet it won't get lower so I didn't try crossing in fear of tripping. Unfortunately this was all I got from the Tombolo and Sanshiroshima.
 
@@ -97,7 +97,7 @@ I was starving waiting for Doagashima Shokudo to open. They had a lot of Yuru Ca
 
 This park was rather big, had a tourist information spot with souvenirs and road to different sites such as diving and flower viewing. I went to the Uma Rock took some picture and moved on. (The Tokoroten was 450yen a bottle here)
 
-Lovers Cape
+[Lovers Cape](https://imgur.com/a/hu7AeST)
 
 This was not part of the Geo spots our campers went to, but I figured why not since it was along the road.
 Tons of couples as expected, I helped some people take some pictures and figured I did my good deed for today, took some pictures and moved on.
@@ -110,13 +110,19 @@ I made the mistake of parking a little bit far, so I had to walk a lot to circle
 
 Plan: Cape Deai, Cape Ose hand back car. 
 
-Cape Deai
+[Cape Deai](https://imgur.com/a/PtLG9JZ)
 
 I had the alarm at 0500 to try catching the sunrise at Cape Deai, but little did I realise that the sun came up from wrong side so I made a huge mistake... I did manage to catch Mt. Fuji in the ring though!
 
-Cape Ose
+[Cape Ose](https://imgur.com/a/J2RW9ui)
 
 There was a big parking spot here, and fee was based on hours, I spent around 50mins I believe. I had a walk to the shrine and pond and took some pictures. The scenery was really stunning here, but the water looked a little bit muddy, and the fishes were "onto" the visitors expecting food or something. 
 
 ### Ending thoughts
 I could've done more prework like rewatching the anime to save some screenshots for the comparison, some I remembered but there are tons I don't remember. I said in the beginning it was a pilgrimage but I think it mostly ended up with me exploring places the campers went to and I took pictures of my own. I was really bumped at day2 going south, but that's life. Perhaps next time I will do Hamamatsu and Yamanashi again. Renting a car wasn't a problem, I had my own insurance but I have no idea how it will play out if an accident were to happen. Will rent again though, the people I talked with were really kind and helpful. Hope someone finds a little bit of joy reading this, and happy campers!
+
+### Bonus
+[Shelter](https://imgur.com/a/MZlEp3s)
+
+I went to the place Bocchi the Rock featured, Shelter. I heard there were some talk about people only coming for pictures, so I looked at their program and saw a concert and went there to watch it. 10/10 fantastic atmosphere, cheap drinks and met some lovely people there!
+
