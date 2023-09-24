@@ -42,6 +42,7 @@ Early day again to catch the train Ichikawadaimon station to Mishima Station to 
 There were a lot of animals to see here. I felt a little out odd being the loner, but it is what it is. There weren't a lot of Capypara in the hot spring since it was burning outside. But I managed to snap some pictures, the red pandas and the curled up Fennec were SO freaking cute. I got myself some souvenirs before heading to Mt. Omuro
 
 [Mt. Omuro](https://imgur.com/a/RVnFONs)
+
 There were tons of people and tons of free parking. I rode the lift up and got snapped a picture and walked around the crater before asking someone to take a pic of me of the Mt. Omuro sign. The weather and view was insanely good, and this is coming from someone who is not really into nature. 
 
 ### Day4:
@@ -74,7 +75,8 @@ At dinner I met a really nice thai/japanese couple who helped me with some misun
 
 Plan: Tombolo bridge, Dogashima cave tour, Kamego Rock, Uma Rock, Sawada Park, Dogashima Shokudo.
 
-[Tombolo bridge take two](https://imgur.com/a/7phry12)
+Tombolo bridge take two
+
 A lot were on the plan so I checked out early to see the Tombolo Bridge again. In the morning the water was about 40-50cm ish, and checking the water sheet it won't get lower so I didn't try crossing in fear of tripping. Unfortunately this was all I got from the Tombolo and Sanshiroshima.
 
 Kamgeo Rock
