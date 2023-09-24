@@ -1,7 +1,7 @@
 ### Intro
 Having planned a trip with friends to Japan, then getting ditched one by one and having no idea if I should do a solo trip or not I remembered reading a Yuru Camp Pilgrimage post on Reddit. After re-reading I decided to plan a trip to the holy grail of real life Yuru Camp locations as well.
 
-I did not research any of these locations, I had only a few days to put this together and I give my huge HUGE thanks to u/peaceshot for literally putting out the plan on the silver platter. As well as the owner of https://animesitemap.pages.dev/map/series/yuru-camp/ without these two, I wouldn't have experienced this. I only put together imgur albums without the comparing shots, apologize if this seemed low effort, I'm writing this almost falling asleep as I have to go to work tomorrow and I really wanted to share my experience. 
+I did not research any of these locations, I had only a few days to put this together and I give my huge HUGE thanks to u/peaceshot for literally putting out the plan on the silver platter. As well as the owner of https://animesitemap.pages.dev/map/series/yuru-camp/ without these two, I wouldn't have experienced this. I only put together imgur albums without the comparing shots, apologize if this seemed low effort, I'm writing this almost falling asleep as I have to go to work tomorrow and I really wanted to share my experience. I'm also not into taking pictures, all of these were taken on a phone with no editing.
 
 ### Day0:
 
